@@ -62,6 +62,80 @@ ArthaDrishti AI is a next-generation, AI-driven Anti-Money Laundering (AML) and 
     - Dataset Management Console with real-time record counters (118k KYC, 50k Edges, 5.9k Disputes) and one-click "Re-ingest & Re-score" trigger.
 
 ---
+## Existing Solutions vs. Our Proposed Solution
+
+Several enterprise financial-crime and AML solutions already provide capabilities such as transaction monitoring, machine learning, graph analytics, risk scoring, investigation, and regulatory reporting. Our objective is not to claim that these individual capabilities are new, but to combine them into a modular, integrated and agent-oriented financial-crime investigation workflow.
+
+| Existing Solution | Major Capabilities | Difference from Our Proposed Solution |
+
+|---|---|---|
+
+| **Oracle Financial Crime & Compliance Management (FCCM)** | Transaction monitoring, behavioral analytics, ML-based risk scoring, graph intelligence, investigation, AI-assisted investigation and SAR reporting. | Enterprise-scale commercial ecosystem. Our approach focuses on a lightweight, modular and customizable architecture that integrates risk analysis, network intelligence, investigation and reporting into one prototype workflow. |
+
+| **NICE Actimize** | AML transaction monitoring, rules, machine learning, anomaly detection, graph/network analytics, alert prioritization and case investigation. | Mature enterprise AML platform. Our approach focuses on a simpler and more customizable architecture with an AI-agent-oriented investigation workflow. |
+
+| **Quantexa** | Entity resolution, graph analytics, contextual intelligence, AML monitoring and investigation of hidden relationships. | Strong enterprise-scale data and entity intelligence platform. Our system focuses on combining network analysis with multi-factor risk scoring, case management, alerts and AI-assisted investigation in a modular architecture. |
+
+| **RBIH MuleHunter.AI** | AI/ML-based detection of suspected mule accounts using transactional and account-related information. | Primarily focused on mule-account detection. Our system aims at a broader financial-crime investigation workflow involving risk assessment, network analysis, cases, alerts, investigation and reporting. |
+
+| **Feedzai AML** | AI/ML-based AML monitoring, behavioral analysis, network analysis, alert prioritization, investigation and regulatory reporting. | Enterprise AML ecosystem with extensive integrations. Our approach focuses on an accessible, modular and customizable prototype architecture combining multiple investigation capabilities. |
+
+| **SAS Fraud & Financial Crime** | AI/ML, transaction monitoring, anomaly detection, network analysis, investigation and compliance capabilities. | Enterprise-grade platform with extensive infrastructure. Our proposed architecture is designed as a modular prototype that can be customized and extended for specific financial-crime investigation requirements. |
+
+## Key Differentiation of Our Solution
+
+### 1. Multi-Factor Risk Assessment
+
+Our system combines multiple risk signals instead of depending only on individual transaction rules.
+
+These signals can include:
+
+- KYC-related risk
+- Complaint information
+- Transaction behaviour
+- Account relationships
+- Network characteristics
+- PEP and high-risk indicators
+
+These factors contribute to an overall risk assessment for an account, transaction or case.
+
+### 2. Network-Based Financial Crime Investigation
+
+Our system represents financial relationships as a graph:
+
+- **Accounts → Nodes**
+- **Transactions/Relationships → Edges**
+
+This allows the system to identify patterns such as:
+
+- Suspicious clusters
+- Circular transaction flows
+- Highly connected entities
+- Potential mule-account networks
+- Layered transaction relationships
+
+Graph analytics itself is already used by existing enterprise AML solutions. Our focus is on integrating network intelligence into our overall investigation workflow.
+
+### 3. Integrated Investigation Workflow
+
+Our system brings multiple investigation capabilities together:
+
+```text
+Data
+  ↓
+Risk Analysis
+  ↓
+Network Analysis
+  ↓
+Risk Scoring
+  ↓
+Alerts / Cases
+  ↓
+Investigation
+  ↓
+Reporting
+  ↓
+Audit Trail
 
 ## Tech Stack
 
